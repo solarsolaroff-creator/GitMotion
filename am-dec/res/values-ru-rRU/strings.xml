@@ -932,6 +932,7 @@
     <string name="effect_param_steps">Шаги</string>
     <string name="effect_param_steps_per_sec">Шагов в секунду</string>
     <string name="effect_param_strength">Интенсивность</string>
+    <string name="effect_param_softness">Мягкость</string>
     <string name="effect_param_stretch">Растянуть</string>
     <string name="effect_param_style">Стиль</string>
     <string name="effect_param_sweep">Сдвиг</string>

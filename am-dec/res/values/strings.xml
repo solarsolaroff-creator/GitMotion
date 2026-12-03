@@ -1029,6 +1029,7 @@ Please send this ID to Alight Creative support for further assistance."</string>
     <string name="effect_param_steps">Steps</string>
     <string name="effect_param_steps_per_sec">Steps/sec</string>
     <string name="effect_param_strength">Strength</string>
+    <string name="effect_param_softness">Softness</string>
     <string name="effect_param_stretch">Stretch</string>
     <string name="effect_param_style">Style</string>
     <string name="effect_param_sweep">Sweep</string>
