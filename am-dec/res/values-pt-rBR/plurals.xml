@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="copy_layer">
+        <item quantity="other">Copiar %d Camadas</item>
+        <item quantity="one">Copiar %d Camada</item>
+    </plurals>
+    <plurals name="delete_elements_title">
+        <item quantity="other">Excluir %d elementos</item>
+        <item quantity="one">Excluir %d elemento</item>
+    </plurals>
+    <plurals name="delete_projects_title">
+        <item quantity="other">Excluir %d projetos</item>
+        <item quantity="one">Excluir %d projeto</item>
+    </plurals>
+    <plurals name="duplicate_elements_title">
+        <item quantity="other">%d elementos duplicados</item>
+        <item quantity="one">%d elemento duplicado</item>
+    </plurals>
+    <plurals name="duplicate_layer_ios">
+        <item quantity="other">Duplicar %d Camadas</item>
+        <item quantity="one">Duplicar %d Camada</item>
+    </plurals>
+    <plurals name="duplicate_projects_title">
+        <item quantity="other">%d projetos duplicados</item>
+        <item quantity="one">%d projeto duplicado</item>
+    </plurals>
+    <plurals name="elements_selected">
+        <item quantity="other">%d elementos selecionados</item>
+        <item quantity="one">%d elemento selecionado</item>
+    </plurals>
+    <plurals name="expires_n_days">
+        <item quantity="other">A oferta expira em %1$d dias.</item>
+        <item quantity="one">A oferta expira em %1$d dia.</item>
+    </plurals>
+    <plurals name="expires_n_hours">
+        <item quantity="other">A oferta expira em %1$d horas</item>
+        <item quantity="one">A oferta expira em %1$d hora.</item>
+    </plurals>
+    <plurals name="fui_error_weak_password">
+        <item quantity="other">A senha não é forte o suficiente. Use pelo menos %1$d caracteres e combine letras e números.</item>
+        <item quantity="one">A senha não é forte o suficiente. Use pelo menos %1$d caractere e combine letras e números.</item>
+    </plurals>
+    <plurals name="import_element_title">
+        <item quantity="other">Importar %d elementos</item>
+        <item quantity="one">Importar %d elemento</item>
+    </plurals>
+    <plurals name="import_project_title">
+        <item quantity="other">Importar %d projetos</item>
+        <item quantity="one">Importar %d projeto</item>
+    </plurals>
+    <plurals name="layers_selected">
+        <item quantity="other">%d camadas selecionadas</item>
+        <item quantity="one">%d camada selecionada</item>
+    </plurals>
+    <plurals name="linked_projects_missing">
+        <item quantity="other">Faltam os originais de %d projetos/elementos vinculados; as cópias mais recentes incorporadas ao projeto serão usadas em seu lugar.</item>
+        <item quantity="one">Falta o original de um projeto/elemento vinculado; a cópia mais recente incorporada ao projeto será usada em seu lugar.</item>
+    </plurals>
+    <plurals name="more_count">
+        <item quantity="other">+ mais %d</item>
+        <item quantity="one">+ mais %d</item>
+    </plurals>
+    <plurals name="n_day_pass">
+        <item quantity="other">Passe de %d dias</item>
+        <item quantity="one">Passe de %d dia</item>
+    </plurals>
+    <plurals name="n_day_trial">
+        <item quantity="other">Inclui período de teste gratuito de %d dias</item>
+        <item quantity="one">Inclui período de teste gratuito de %d dia</item>
+    </plurals>
+    <plurals name="n_hour_pass">
+        <item quantity="other">Passe de %d horas</item>
+        <item quantity="one">Passe de %d hora</item>
+    </plurals>
+    <plurals name="n_minute_pass">
+        <item quantity="other">Passe de %d minutos</item>
+        <item quantity="one">Passe de %d minuto</item>
+    </plurals>
+    <plurals name="n_month_pass">
+        <item quantity="other">Passe de %d meses</item>
+        <item quantity="one">Passe de %d mês</item>
+    </plurals>
+    <plurals name="n_month_subscription_member">
+        <item quantity="other">Assinatura de %d meses</item>
+        <item quantity="one">Assinatura %d mês</item>
+    </plurals>
+    <plurals name="n_year_pass">
+        <item quantity="other">Passe de %d anos</item>
+        <item quantity="one">Passe de %d ano</item>
+    </plurals>
+    <plurals name="n_year_sub_member">
+        <item quantity="other">Assinatura de %d anos</item>
+        <item quantity="one">Assinatura %d ano</item>
+    </plurals>
+    <plurals name="paste_layer">
+        <item quantity="other">Colar %d Camadas</item>
+        <item quantity="one">Colar %d Camada</item>
+    </plurals>
+    <plurals name="projects_selected">
+        <item quantity="other">%d projetos selecionados</item>
+        <item quantity="one">%d projeto selecionado</item>
+    </plurals>
+</resources>

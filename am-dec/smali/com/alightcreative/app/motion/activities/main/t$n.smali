@@ -1,0 +1,46 @@
+.class final Lcom/alightcreative/app/motion/activities/main/t$n;
+.super Ljava/lang/Object;
+.source "MainTab_TutorialFragment.kt"
+
+# interfaces
+.implements Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout$j;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/alightcreative/app/motion/activities/main/t;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/alightcreative/app/motion/activities/main/t;
+
+
+# direct methods
+.method constructor <init>(Lcom/alightcreative/app/motion/activities/main/t;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/alightcreative/app/motion/activities/main/t$n;->a:Lcom/alightcreative/app/motion/activities/main/t;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/alightcreative/app/motion/activities/main/t$n;->a:Lcom/alightcreative/app/motion/activities/main/t;
+
+    invoke-static {v0}, Lcom/alightcreative/app/motion/activities/main/t;->F(Lcom/alightcreative/app/motion/activities/main/t;)V
+
+    return-void
+.end method

@@ -1,0 +1,69 @@
+.class public final Lcom/google/protobuf/l$b;
+.super Lcom/google/protobuf/k$b;
+.source "com.google.firebase:protolite-well-known-types@@16.0.1"
+
+# interfaces
+.implements Lcom/google/protobuf/u;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/protobuf/l;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/protobuf/k$b<",
+        "Lcom/google/protobuf/l;",
+        "Lcom/google/protobuf/l$b;",
+        ">;",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    .line 2
+    invoke-static {}, Lcom/google/protobuf/l;->C()Lcom/google/protobuf/l;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/google/protobuf/k$b;-><init>(Lcom/google/protobuf/k;)V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/google/protobuf/l$a;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/protobuf/l$b;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public x(I)Lcom/google/protobuf/l$b;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/k$b;->q()V
+
+    .line 2
+    iget-object v0, p0, Lcom/google/protobuf/k$b;->c:Lcom/google/protobuf/k;
+
+    check-cast v0, Lcom/google/protobuf/l;
+
+    invoke-static {v0, p1}, Lcom/google/protobuf/l;->D(Lcom/google/protobuf/l;I)V
+
+    return-object p0
+.end method

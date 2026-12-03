@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="copy_layer">
+        <item quantity="other">Копировать %d слоев</item>
+        <item quantity="one">Копировать %d слоя</item>
+        <item quantity="few">Копировать %d слоев</item>
+        <item quantity="many">Копировать %d слоев</item>
+    </plurals>
+    <plurals name="delete_elements_title">
+        <item quantity="other">Удаление элементов: %d</item>
+        <item quantity="one">Удаление элементов: %d</item>
+        <item quantity="few">Удаление элементов: %d</item>
+        <item quantity="many">Удаление элементов: %d</item>
+    </plurals>
+    <plurals name="delete_projects_title">
+        <item quantity="other">Удаление проектов: %d</item>
+        <item quantity="one">Удаление проектов: %d</item>
+        <item quantity="few">Удаление проектов: %d</item>
+        <item quantity="many">Удаление проектов: %d</item>
+    </plurals>
+    <plurals name="duplicate_elements_title">
+        <item quantity="other">Дублирование элементов: %d</item>
+        <item quantity="one">Дублирование элементов: %d</item>
+        <item quantity="few">Дублирование элементов: %d</item>
+        <item quantity="many">Дублирование элементов: %d</item>
+    </plurals>
+    <plurals name="duplicate_layer_ios">
+        <item quantity="other">Дубликат %d слоев</item>
+        <item quantity="one">Дубликат %d слоя</item>
+        <item quantity="few">Дубликат %d слоев</item>
+        <item quantity="many">Дубликат %d слоев</item>
+    </plurals>
+    <plurals name="duplicate_projects_title">
+        <item quantity="other">Дублирование проектов: %d</item>
+        <item quantity="one">Дублирование проектов: %d</item>
+        <item quantity="few">Дублирование проектов: %d</item>
+        <item quantity="many">Дублирование проектов: %d</item>
+    </plurals>
+    <plurals name="elements_selected">
+        <item quantity="other">Выбрано элементов: %d</item>
+        <item quantity="one">Выбрано элементов: %d</item>
+        <item quantity="few">Выбрано элементов: %d</item>
+        <item quantity="many">Выбрано элементов: %d</item>
+    </plurals>
+    <plurals name="expires_n_days">
+        <item quantity="other">Срок действия акции истекает через %1$d дня/дней.</item>
+        <item quantity="one">Срок действия акции истекает через %1$d дня</item>
+        <item quantity="few">Срок действия акции истекает через %1$d дня.</item>
+        <item quantity="many">Срок действия акции истекает через %1$d дней.</item>
+    </plurals>
+    <plurals name="expires_n_hours">
+        <item quantity="other">Срок действия акции истекает через %1$d ч.</item>
+        <item quantity="one">Срок действия акции истекает через %1$d ч.</item>
+        <item quantity="few">Срок действия акции истекает через %1$d ч.</item>
+        <item quantity="many">Срок действия акции истекает через %1$d ч.</item>
+    </plurals>
+    <plurals name="import_element_title">
+        <item quantity="other">Импорт элементов: %d</item>
+        <item quantity="one">Импорт элемента: %d</item>
+        <item quantity="few">Импорт элементов: %d</item>
+        <item quantity="many">Импорт элементов: %d</item>
+    </plurals>
+    <plurals name="import_project_title">
+        <item quantity="other">Импорт проектов: %d</item>
+        <item quantity="one">Импорт проекта: %d</item>
+        <item quantity="few">Импорт проектов: %d</item>
+        <item quantity="many">Импорт проектов: %d</item>
+    </plurals>
+    <plurals name="layers_selected">
+        <item quantity="other">Выбрано слоев: %d</item>
+        <item quantity="one">Выбрано слоев: %d</item>
+        <item quantity="few">Выбрано слоев: %d</item>
+        <item quantity="many">Выбрано слоев: %d</item>
+    </plurals>
+    <plurals name="linked_projects_missing">
+        <item quantity="other">Отсутствуют оригиналы %d привязанных проектов/элементов. Вместо них будут использованы самые последние сохраненные копии из этого проекта.</item>
+        <item quantity="one">Отсутствует оригинал привязанного проекта/элемента. Вместо него будет использована самая последняя сохраненная копия из этого проекта.</item>
+        <item quantity="few">Отсутствуют оригиналы %d привязанных проектов/элементов. Вместо них будут использованы самые последние сохраненные копии из этого проекта.</item>
+        <item quantity="many">Отсутствуют оригиналы %d привязанных проектов/элементов. Вместо них будут использованы самые последние сохраненные копии из этого проекта.</item>
+    </plurals>
+    <plurals name="more_count">
+        <item quantity="other">+ еще %d</item>
+        <item quantity="one">+ еще %d</item>
+        <item quantity="few">+ еще %d</item>
+        <item quantity="many">+ еще %d</item>
+    </plurals>
+    <plurals name="n_day_pass">
+        <item quantity="other">%d-дневное пользование</item>
+        <item quantity="one">%d-дневное пользование</item>
+        <item quantity="few">%d-дневное пользование</item>
+        <item quantity="many">%d-дневное пользование</item>
+    </plurals>
+    <plurals name="n_day_trial">
+        <item quantity="other">Включает %d-дневный бесплатный пробный период</item>
+        <item quantity="one">Включает %d-дневный бесплатный пробный период</item>
+        <item quantity="few">Включает %d-дневный бесплатный пробный период</item>
+        <item quantity="many">Включает %d-дневный бесплатный пробный период</item>
+    </plurals>
+    <plurals name="n_hour_pass">
+        <item quantity="other">%d-часовое пользование</item>
+        <item quantity="one">%d-часовое пользование</item>
+        <item quantity="few">%d-часовое пользование</item>
+        <item quantity="many">%d-часовое пользование</item>
+    </plurals>
+    <plurals name="n_minute_pass">
+        <item quantity="other">%d-минутное пользование</item>
+        <item quantity="one">%d-минутное пользование</item>
+        <item quantity="few">%d-минутное пользование</item>
+        <item quantity="many">%d-минутное пользование</item>
+    </plurals>
+    <plurals name="n_month_pass">
+        <item quantity="other">%d-месячное пользование</item>
+        <item quantity="one">%d-месячное пользование</item>
+        <item quantity="few">%d-месячное пользование</item>
+        <item quantity="many">%d-месячное пользование</item>
+    </plurals>
+    <plurals name="n_month_subscription_member">
+        <item quantity="other">Подписка сроком %d месяца</item>
+        <item quantity="one">Подписка сроком %d месяца</item>
+        <item quantity="few">Подписка сроком %d месяца</item>
+        <item quantity="many">Подписка сроком %d месяца</item>
+    </plurals>
+    <plurals name="n_year_pass">
+        <item quantity="other">Пользование в течение %d лет</item>
+        <item quantity="one">Пользование в течение %d лет</item>
+        <item quantity="few">Пользование в течение %d лет</item>
+        <item quantity="many">Пользование в течение %d лет</item>
+    </plurals>
+    <plurals name="n_year_sub_member">
+        <item quantity="other">Подписка сроком %d года/лет</item>
+        <item quantity="one">Подписка сроком %d года/лет</item>
+        <item quantity="few">Подписка сроком %d года/лет</item>
+        <item quantity="many">Подписка сроком %d года/лет</item>
+    </plurals>
+    <plurals name="paste_layer">
+        <item quantity="other">Вставить %d слоев</item>
+        <item quantity="one">Вставить %d слоя</item>
+        <item quantity="few">Вставить %d слоев</item>
+        <item quantity="many">Вставить %d слоев</item>
+    </plurals>
+    <plurals name="projects_selected">
+        <item quantity="other">Выбрано проектов: %d</item>
+        <item quantity="one">Выбрано проектов: %d</item>
+        <item quantity="few">Выбрано проектов: %d</item>
+        <item quantity="many">Выбрано проектов: %d</item>
+    </plurals>
+</resources>

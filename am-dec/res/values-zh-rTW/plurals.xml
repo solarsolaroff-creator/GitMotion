@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="copy_layer">
+        <item quantity="other">複製%d個圖層</item>
+    </plurals>
+    <plurals name="delete_elements_title">
+        <item quantity="other">刪除%d個元素</item>
+    </plurals>
+    <plurals name="delete_projects_title">
+        <item quantity="other">刪除%d個項目</item>
+    </plurals>
+    <plurals name="duplicate_elements_title">
+        <item quantity="other">複製%d個元素</item>
+    </plurals>
+    <plurals name="duplicate_layer_ios">
+        <item quantity="other">複製%d個圖層</item>
+    </plurals>
+    <plurals name="duplicate_projects_title">
+        <item quantity="other">複製%d個項目</item>
+    </plurals>
+    <plurals name="elements_selected">
+        <item quantity="other">已選擇%d個元素</item>
+    </plurals>
+    <plurals name="expires_n_days">
+        <item quantity="other">優惠在%1$d天後過期。</item>
+    </plurals>
+    <plurals name="expires_n_hours">
+        <item quantity="other">優惠在%1$d小時後過期</item>
+    </plurals>
+    <plurals name="fui_error_weak_password">
+        <item quantity="other">密碼安全強度不足。請使用至少 %1$d 個字元並混用字母和數字</item>
+        <item quantity="one">密碼安全強度不足。請使用至少 %1$d 個字元並混用字母和數字</item>
+    </plurals>
+    <plurals name="import_element_title">
+        <item quantity="other">匯入%d個元素</item>
+    </plurals>
+    <plurals name="import_project_title">
+        <item quantity="other">匯入%d個項目</item>
+    </plurals>
+    <plurals name="layers_selected">
+        <item quantity="other">已選擇%d個圖層</item>
+    </plurals>
+    <plurals name="linked_projects_changed">
+        <item quantity="other">%d個連結的項目/元素已更改。您要更新此項目中的嵌入式副本嗎？</item>
+    </plurals>
+    <plurals name="linked_projects_missing">
+        <item quantity="other">%d個連結的項目/元素的原件丟失；將使用此項目中最新的嵌入式副本。</item>
+    </plurals>
+    <plurals name="more_count">
+        <item quantity="other">加多%d</item>
+    </plurals>
+    <plurals name="n_day_pass">
+        <item quantity="other">%d天通行證</item>
+    </plurals>
+    <plurals name="n_day_trial">
+        <item quantity="other">包括%d天免費試用</item>
+    </plurals>
+    <plurals name="n_hour_pass">
+        <item quantity="other">%d小時通行證</item>
+    </plurals>
+    <plurals name="n_minute_pass">
+        <item quantity="other">%d分鐘通行證</item>
+    </plurals>
+    <plurals name="n_month_pass">
+        <item quantity="other">%d月通行證</item>
+    </plurals>
+    <plurals name="n_month_subscription_member">
+        <item quantity="other">%d月訂閱會員</item>
+    </plurals>
+    <plurals name="n_year_pass">
+        <item quantity="other">%d年通行證</item>
+    </plurals>
+    <plurals name="n_year_sub_member">
+        <item quantity="other">%d年訂閱會員</item>
+    </plurals>
+    <plurals name="paste_layer">
+        <item quantity="other">粘貼%d個圖層</item>
+    </plurals>
+    <plurals name="projects_selected">
+        <item quantity="other">已選擇%d個項目</item>
+    </plurals>
+</resources>

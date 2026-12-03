@@ -1,0 +1,39 @@
+name: Build AM Material2 APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Download tools
+        run: |
+          mkdir -p tools
+          curl -L -o tools/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar
+          curl -L -o tools/uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
+
+      - name: Build APK
+        run: |
+          java -jar tools/apktool.jar b -o am-m2-unsigned.apk am-dec
+
+      - name: Sign APK
+        run: |
+          java -jar tools/uber-apk-signer.jar -a am-m2-unsigned.apk --out signed
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AlightMotion-Material2
+          path: signed/*.apk

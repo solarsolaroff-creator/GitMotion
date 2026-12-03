@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/color_picker_popup_holder" android:background="@drawable/round_rect5dp_a11a25" android:layout_width="wrap_content" android:layout_height="133.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/selector_nor_w1_act_y1" android:gravity="center" android:id="@id/topText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:text="@string/top" android:layout_weight="1.0" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/selector_nor_w1_act_y1" android:gravity="center" android:id="@id/bottomText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:text="@string/bottom" android:layout_weight="1.0" />
+    <View android:background="@color/D2" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/selector_nor_w1_act_y1" android:gravity="center" android:id="@id/removeText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:text="@string/remove" android:layout_weight="1.0" />
+</LinearLayout>

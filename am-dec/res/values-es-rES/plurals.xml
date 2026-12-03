@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="copy_layer">
+        <item quantity="other">Copiar %d capas</item>
+        <item quantity="one">Copiar capa</item>
+    </plurals>
+    <plurals name="delete_elements_title">
+        <item quantity="other">Eliminar %d elementos</item>
+        <item quantity="one">Eliminar %d elemento</item>
+    </plurals>
+    <plurals name="delete_projects_title">
+        <item quantity="other">Eliminar %d proyectos</item>
+        <item quantity="one">Eliminar %d proyecto</item>
+    </plurals>
+    <plurals name="duplicate_elements_title">
+        <item quantity="other">Duplicar %d elementos</item>
+        <item quantity="one">Duplicar %d elemento</item>
+    </plurals>
+    <plurals name="duplicate_layer_ios">
+        <item quantity="other">Duplicar %d capas</item>
+        <item quantity="one">Duplicar capa</item>
+    </plurals>
+    <plurals name="duplicate_projects_title">
+        <item quantity="other">Duplicar %d proyectos</item>
+        <item quantity="one">Duplicar %d proyecto</item>
+    </plurals>
+    <plurals name="elements_selected">
+        <item quantity="other">%d elementos seleccionados</item>
+        <item quantity="one">%d elemento seleccionado</item>
+    </plurals>
+    <plurals name="expires_n_days">
+        <item quantity="other">La oferta vence en %1$d días.</item>
+        <item quantity="one">La oferta vence en un día.</item>
+    </plurals>
+    <plurals name="expires_n_hours">
+        <item quantity="other">La oferta vence en %1$d horas</item>
+        <item quantity="one">La oferta vence en una hora.</item>
+    </plurals>
+    <plurals name="import_element_title">
+        <item quantity="other">Importar %d elementos</item>
+        <item quantity="one">Importar elemento</item>
+    </plurals>
+    <plurals name="import_project_title">
+        <item quantity="other">Importar %d proyectos</item>
+        <item quantity="one">Importar proyecto</item>
+    </plurals>
+    <plurals name="layers_selected">
+        <item quantity="other">%d capas seleccionadas</item>
+        <item quantity="one">%d capa seleccionada</item>
+    </plurals>
+    <plurals name="linked_projects_missing">
+        <item quantity="other">Faltan los originales de %d proyectos/elementos vinculados. En su lugar, se utilizarán las copias incrustadas más recientes en este proyecto.</item>
+        <item quantity="one">Falta el original de un proyecto/elemento vinculado. En su lugar, se utilizará la copia incrustada más reciente en este proyecto.</item>
+    </plurals>
+    <plurals name="more_count">
+        <item quantity="other">+%d más</item>
+        <item quantity="one">+%d más</item>
+    </plurals>
+    <plurals name="n_day_pass">
+        <item quantity="other">Pase de %d días</item>
+        <item quantity="one">Pase de un día</item>
+    </plurals>
+    <plurals name="n_day_trial">
+        <item quantity="other">Incluye una prueba gratis de %d días</item>
+        <item quantity="one">Incluye una prueba gratis de %d día</item>
+    </plurals>
+    <plurals name="n_hour_pass">
+        <item quantity="other">Pase de %d horas</item>
+        <item quantity="one">Pase de una hora</item>
+    </plurals>
+    <plurals name="n_minute_pass">
+        <item quantity="other">Pase de %d minutos</item>
+        <item quantity="one">Pase de un minuto</item>
+    </plurals>
+    <plurals name="n_month_pass">
+        <item quantity="other">Pase de %d meses</item>
+        <item quantity="one">Pase de un mes</item>
+    </plurals>
+    <plurals name="n_month_subscription_member">
+        <item quantity="other">Membresía de suscripción de %d meses</item>
+        <item quantity="one">Membresía de suscripción mensual</item>
+    </plurals>
+    <plurals name="n_year_pass">
+        <item quantity="other">Pase de %d años</item>
+        <item quantity="one">Pase de un año</item>
+    </plurals>
+    <plurals name="n_year_sub_member">
+        <item quantity="other">Membresía de suscripción de %d años</item>
+        <item quantity="one">Membresía de suscripción anual</item>
+    </plurals>
+    <plurals name="paste_layer">
+        <item quantity="other">Pegar %d capas</item>
+        <item quantity="one">Pegar capa</item>
+    </plurals>
+    <plurals name="projects_selected">
+        <item quantity="other">%d proyectos seleccionados</item>
+        <item quantity="one">%d proyecto seleccionado</item>
+    </plurals>
+</resources>

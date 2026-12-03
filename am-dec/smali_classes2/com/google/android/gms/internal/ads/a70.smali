@@ -1,0 +1,108 @@
+.class public final Lcom/google/android/gms/internal/ads/a70;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@19.4.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/ra2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/google/android/gms/internal/ads/ra2<",
+        "Lcom/google/android/gms/internal/ads/qe0<",
+        "Lcom/google/android/gms/internal/ads/f90;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final a:Lcom/google/android/gms/internal/ads/ab2;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/android/gms/internal/ads/ab2<",
+            "Lcom/google/android/gms/internal/ads/q70;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>(Lcom/google/android/gms/internal/ads/o60;Lcom/google/android/gms/internal/ads/ab2;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/gms/internal/ads/o60;",
+            "Lcom/google/android/gms/internal/ads/ab2<",
+            "Lcom/google/android/gms/internal/ads/q70;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/a70;->a:Lcom/google/android/gms/internal/ads/ab2;
+
+    return-void
+.end method
+
+.method public static a(Lcom/google/android/gms/internal/ads/o60;Lcom/google/android/gms/internal/ads/ab2;)Lcom/google/android/gms/internal/ads/a70;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/gms/internal/ads/o60;",
+            "Lcom/google/android/gms/internal/ads/ab2<",
+            "Lcom/google/android/gms/internal/ads/q70;",
+            ">;)",
+            "Lcom/google/android/gms/internal/ads/a70;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/a70;
+
+    invoke-direct {v0, p0, p1}, Lcom/google/android/gms/internal/ads/a70;-><init>(Lcom/google/android/gms/internal/ads/o60;Lcom/google/android/gms/internal/ads/ab2;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final synthetic get()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/a70;->a:Lcom/google/android/gms/internal/ads/ab2;
+
+    invoke-interface {v0}, Lcom/google/android/gms/internal/ads/ab2;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 2
+    check-cast v0, Lcom/google/android/gms/internal/ads/q70;
+
+    .line 3
+    new-instance v1, Lcom/google/android/gms/internal/ads/qe0;
+
+    .line 4
+    sget-object v2, Lcom/google/android/gms/internal/ads/sp;->f:Lcom/google/android/gms/internal/ads/av1;
+
+    .line 5
+    invoke-direct {v1, v0, v2}, Lcom/google/android/gms/internal/ads/qe0;-><init>(Ljava/lang/Object;Ljava/util/concurrent/Executor;)V
+
+    const-string v0, "Cannot return null from a non-@Nullable @Provides method"
+
+    .line 6
+    invoke-static {v1, v0}, Lcom/google/android/gms/internal/ads/xa2;->b(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    check-cast v1, Lcom/google/android/gms/internal/ads/qe0;
+
+    return-object v1
+.end method

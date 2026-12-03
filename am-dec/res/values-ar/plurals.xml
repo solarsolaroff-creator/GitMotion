@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="copy_layer">
+        <item quantity="other">نسخ %d طبقة</item>
+        <item quantity="zero">نسخ %d طبقة</item>
+        <item quantity="one">نسخ طبقة</item>
+        <item quantity="two">نسخ %d طبقتين</item>
+        <item quantity="few">نسخ %d طبقات</item>
+        <item quantity="many">نسخ %d طبقة</item>
+    </plurals>
+    <plurals name="delete_elements_title">
+        <item quantity="other">حذف %d عنصر</item>
+        <item quantity="zero">حذف %d عنصر</item>
+        <item quantity="one">حذف %d عنصر</item>
+        <item quantity="two">حذف %d عنصران</item>
+        <item quantity="few">حذف %d عناصر</item>
+        <item quantity="many">حذف %d عنصر</item>
+    </plurals>
+    <plurals name="delete_projects_title">
+        <item quantity="other">حذف %d مشروع</item>
+        <item quantity="zero">حذف %d مشروع</item>
+        <item quantity="one">حذف %d مشروع</item>
+        <item quantity="two">حذف %d مشروعان</item>
+        <item quantity="few">حذف %d مشاريع</item>
+        <item quantity="many">حذف %d مشروع</item>
+    </plurals>
+    <plurals name="duplicate_elements_title">
+        <item quantity="other">نسخ %d عنصر</item>
+        <item quantity="zero">نسخ %d عنصر</item>
+        <item quantity="one">نسخ %d عنصر</item>
+        <item quantity="two">نسخ %d عنصران</item>
+        <item quantity="few">نسخ %d عناصر</item>
+        <item quantity="many">نسخ %d عنصر</item>
+    </plurals>
+    <plurals name="duplicate_layer_ios">
+        <item quantity="other">مكررة %d طبقة</item>
+        <item quantity="zero">مكررة %d طبقة</item>
+        <item quantity="one">طبقة مكررة</item>
+        <item quantity="two">مكررة %d طبقتين</item>
+        <item quantity="few">مكررة %d طبقات</item>
+        <item quantity="many">مكررة %d طبقة</item>
+    </plurals>
+    <plurals name="duplicate_projects_title">
+        <item quantity="other">نسخ %d مشروع</item>
+        <item quantity="zero">نسخ %d مشروع</item>
+        <item quantity="one">نسخ %d مشروع</item>
+        <item quantity="two">نسخ %d مشروعان</item>
+        <item quantity="few">نسخ %d مشاريع</item>
+        <item quantity="many">نسخ %d مشروع</item>
+    </plurals>
+    <plurals name="elements_selected">
+        <item quantity="other">%d عنصر محدد</item>
+        <item quantity="zero">%d عنصر محدد</item>
+        <item quantity="one">%d عنصر محدد</item>
+        <item quantity="two">%d عنصران مُحددان</item>
+        <item quantity="few">%d عناصر محددة</item>
+        <item quantity="many">%d عنصر محدد</item>
+    </plurals>
+    <plurals name="expires_n_days">
+        <item quantity="other">ينتهي العرض في غضون %1$d يوم</item>
+        <item quantity="zero">ينتهي العرض في غضون %1$d يوم</item>
+        <item quantity="one">ينتهي العرض في غضون يوم واحد.</item>
+        <item quantity="two">ينتهي العرض في غضون %1$d يوم</item>
+        <item quantity="few">ينتهي العرض في غضون %1$d أيام</item>
+        <item quantity="many">ينتهي العرض في غضون %1$d يوم</item>
+    </plurals>
+    <plurals name="expires_n_hours">
+        <item quantity="other">ينتهي العرض في غضون %1$d ساعة</item>
+        <item quantity="zero">ينتهي العرض في غضون %1$d ساعة</item>
+        <item quantity="one">العرض ينتهي في غضون ساعة واحدة.</item>
+        <item quantity="two">ينتهي العرض في غضون %1$d ساعة</item>
+        <item quantity="few">ينتهي العرض في غضون %1$d ساعات</item>
+        <item quantity="many">ينتهي العرض في غضون %1$d ساعة</item>
+    </plurals>
+    <plurals name="fui_error_weak_password">
+        <item quantity="other">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام %1$d رقم على الأقل ومزيج من الأحرف والأرقام</item>
+        <item quantity="zero">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام %1$d رقم على الأقل ومزيج من الأحرف والأرقام</item>
+        <item quantity="one">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام رقم واحد (%1$d) على الأقل ومزيج من الأحرف والأرقام</item>
+        <item quantity="two">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام رقمين (%1$d) على الأقل ومزيج من الأحرف والأرقام</item>
+        <item quantity="few">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام %1$d أرقام على الأقل ومزيج من الأحرف والأرقام</item>
+        <item quantity="many">كلمة المرور ليست قوية بما فيه الكفاية. يجب استخدام %1$d رقمًا على الأقل ومزيج من الأحرف والأرقام</item>
+    </plurals>
+    <plurals name="import_element_title">
+        <item quantity="other">استيراد %d عنصر</item>
+        <item quantity="zero">استيراد %d عنصر</item>
+        <item quantity="one">استيراد عنصر</item>
+        <item quantity="two">استيراد %d عنصران</item>
+        <item quantity="few">استيراد %d عناصر</item>
+        <item quantity="many">استيراد %d عنصر</item>
+    </plurals>
+    <plurals name="import_project_title">
+        <item quantity="other">استيراد %d مشروع</item>
+        <item quantity="zero">استيراد %d مشروع</item>
+        <item quantity="one">استيراد مشروع</item>
+        <item quantity="two">استيراد %d مشروعان</item>
+        <item quantity="few">استيراد %d مشروع</item>
+        <item quantity="many">استيراد %d مشاريع</item>
+    </plurals>
+    <plurals name="layers_selected">
+        <item quantity="other">%d طبقة محددة</item>
+        <item quantity="zero">%d طبقة محددة</item>
+        <item quantity="one">%d طبقة محددة</item>
+        <item quantity="two">%d طبقتان محددتان</item>
+        <item quantity="few">%d طبقات محددة</item>
+        <item quantity="many">%d طبقة محددة</item>
+    </plurals>
+    <plurals name="linked_projects_missing">
+        <item quantity="other">أصول %d من المشاريع/العناصر المرتبطة مفقودة؛ ستُستخدم أحدث النسخ المضمنة في هذا المشروع بدلاً من ذلك.</item>
+        <item quantity="zero">أصول %d من المشاريع/العناصر المرتبطة مفقودة؛ ستُستخدم أحدث النسخ المضمنة في هذا المشروع بدلاً من ذلك.</item>
+        <item quantity="one">أصل المشروع/العنصر المرتبط مفقود؛ ستُستخدم أحدث نسخة مضمنة في هذا المشروع بدلاً من ذلك.</item>
+        <item quantity="two">أصول %d من المشاريع/العناصر المرتبطة مفقودة؛ ستُستخدم أحدث النسخ المضمنة في هذا المشروع بدلاً من ذلك.</item>
+        <item quantity="few">أصول %d من المشاريع/العناصر المرتبطة مفقودة؛ ستُستخدم أحدث النسخ المضمنة في هذا المشروع بدلاً من ذلك.</item>
+        <item quantity="many">أصول %d من المشاريع/العناصر المرتبطة مفقودة؛ ستُستخدم أحدث النسخ المضمنة في هذا المشروع بدلاً من ذلك.</item>
+    </plurals>
+    <plurals name="more_count">
+        <item quantity="other">+%d اضافية</item>
+        <item quantity="zero">+%d اضافية</item>
+        <item quantity="one">+%d اضافية</item>
+        <item quantity="two">+%d اضافية</item>
+        <item quantity="few">+%d اضافية</item>
+        <item quantity="many">+%d اضافية</item>
+    </plurals>
+    <plurals name="n_day_pass">
+        <item quantity="other">تصريح %d يوم</item>
+        <item quantity="zero">تصريح %d يوم</item>
+        <item quantity="one">تصريح يوم واحد</item>
+        <item quantity="two">تصريح %d يوم</item>
+        <item quantity="few">تصريح %d أيام</item>
+        <item quantity="many">تصريح %d يوم</item>
+    </plurals>
+    <plurals name="n_day_trial">
+        <item quantity="other">يشمل %d يوم تجربة مجانية</item>
+        <item quantity="zero">يشمل %d يوم تجربة مجانية</item>
+        <item quantity="one">يشمل %d يوم تجربة مجانية</item>
+        <item quantity="two">يشمل %d يوم تجربة مجانية</item>
+        <item quantity="few">يشمل %d أيام تجربة مجانية</item>
+        <item quantity="many">يشمل %d يوم تجربة مجانية</item>
+    </plurals>
+    <plurals name="n_hour_pass">
+        <item quantity="other">تصريح %d ساعة</item>
+        <item quantity="zero">تصريح %d ساعة</item>
+        <item quantity="one">تصريح ساعة واحدة</item>
+        <item quantity="two">تصريح %d ساعة</item>
+        <item quantity="few">تصريح %d ساعات</item>
+        <item quantity="many">تصريح %d ساعة</item>
+    </plurals>
+    <plurals name="n_minute_pass">
+        <item quantity="other">تصريح %d دقيقة</item>
+        <item quantity="zero">تصريح %d دقيقة</item>
+        <item quantity="one">تصريح دقيقة واحدة</item>
+        <item quantity="two">تصريح %d دقيقة</item>
+        <item quantity="few">تصريح %d دقائق</item>
+        <item quantity="many">تصريح %d دقيقة</item>
+    </plurals>
+    <plurals name="n_month_pass">
+        <item quantity="other">تصريح %d شهر</item>
+        <item quantity="zero">تصريح %d شهر</item>
+        <item quantity="one">تصريح شهر واحد</item>
+        <item quantity="two">تصريح %d شهر</item>
+        <item quantity="few">تصريح %d أشهر</item>
+        <item quantity="many">تصريح %d شهر</item>
+    </plurals>
+    <plurals name="n_month_subscription_member">
+        <item quantity="other">%d - شهر عضوية اشتراك</item>
+        <item quantity="zero">%d - شهر عضوية اشتراك</item>
+        <item quantity="one">عضوية الاشتراك شهريا</item>
+        <item quantity="two">%d - شهرين عضوية اشتراك</item>
+        <item quantity="few">%d - أشهر عضوية اشتراك</item>
+        <item quantity="many">%d - شهر عضوية اشتراك</item>
+    </plurals>
+    <plurals name="n_year_pass">
+        <item quantity="other">تصريح %d سنة</item>
+        <item quantity="zero">تصريح %d سنة</item>
+        <item quantity="one">تصريح سنة واحدة</item>
+        <item quantity="two">تصريح %d سنة</item>
+        <item quantity="few">تصريح %d سنين</item>
+        <item quantity="many">تصريح %d سنة</item>
+    </plurals>
+    <plurals name="n_year_sub_member">
+        <item quantity="other">%d - سنة عضوية اشتراك</item>
+        <item quantity="zero">%d - سنة عضوية اشتراك</item>
+        <item quantity="one">عضوية الاشتراك السنوي</item>
+        <item quantity="two">%d - سنتان عضوية اشتراك</item>
+        <item quantity="few">%d - سنين عضوية اشتراك</item>
+        <item quantity="many">%d - سنة عضوية اشتراك</item>
+    </plurals>
+    <plurals name="paste_layer">
+        <item quantity="other">لصق %d طبقة</item>
+        <item quantity="zero">لصق %d طبقة</item>
+        <item quantity="one">طبقة لصق</item>
+        <item quantity="two">لصق %d طبقتين</item>
+        <item quantity="few">لصق %d طبقات</item>
+        <item quantity="many">لصق %d طبقة</item>
+    </plurals>
+    <plurals name="projects_selected">
+        <item quantity="other">%d مشروع محدد</item>
+        <item quantity="zero">%d مشروع محدد</item>
+        <item quantity="one">%d مشروع محدد</item>
+        <item quantity="two">%d مشروعان مُحددان</item>
+        <item quantity="few">%d مشاريع محددة</item>
+        <item quantity="many">%d مشروع محدد</item>
+    </plurals>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/actionBar" android:background="?amSubmenuActionBarBG" android:layout_width="0.0dip" android:layout_height="42.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageButton android:id="@id/navBack" android:background="@android:color/transparent" android:layout_width="40.0dip" android:layout_height="fill_parent" app:srcCompat="@drawable/ac_ic_back" />
+        <TextView android:textColor="#ffffffff" android:ellipsize="middle" android:layout_gravity="center_vertical" android:id="@id/pageTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/overflow" android:background="@android:color/transparent" android:visibility="visible" android:layout_width="40.0dip" android:layout_height="fill_parent" app:srcCompat="@drawable/ic_more_vert_white_24dp" />
+    </LinearLayout>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefreshPage" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/actionBar">
+        <WebView android:id="@id/downloadWebview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <ProgressBar android:id="@id/loadingProgress" android:layout_width="0.0dip" android:layout_height="2.5dip" android:progressTint="@color/amAccentColor" android:progressBackgroundTint="@color/amBackgroundDark" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/actionBar" style="@android:style/Widget.ProgressBar.Horizontal" />
+</androidx.constraintlayout.widget.ConstraintLayout>
