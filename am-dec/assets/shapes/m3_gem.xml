@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_gem" name="M3 Gem">
+<shape id="com.alightcreative.shapes.m3_gem" name="@am:string/shape_m3_gem">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

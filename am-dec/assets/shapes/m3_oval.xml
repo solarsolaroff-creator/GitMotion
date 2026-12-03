@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_oval" name="M3 Oval">
+<shape id="com.alightcreative.shapes.m3_oval" name="@am:string/shape_m3_oval">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_pentagon" name="M3 Pentagon">
+<shape id="com.alightcreative.shapes.m3_pentagon" name="@am:string/shape_m3_pentagon">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

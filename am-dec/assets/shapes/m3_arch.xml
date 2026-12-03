@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_arch" name="M3 Arch">
+<shape id="com.alightcreative.shapes.m3_arch" name="@am:string/shape_m3_arch">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

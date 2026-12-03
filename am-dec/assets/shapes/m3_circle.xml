@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_circle" name="M3 Circle">
+<shape id="com.alightcreative.shapes.m3_circle" name="@am:string/shape_m3_circle">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

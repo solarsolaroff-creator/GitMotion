@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_heart" name="M3 Heart">
+<shape id="com.alightcreative.shapes.m3_heart" name="@am:string/shape_m3_heart">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_flower" name="M3 Flower">
+<shape id="com.alightcreative.shapes.m3_flower" name="@am:string/shape_m3_flower">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />

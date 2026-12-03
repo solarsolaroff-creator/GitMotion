@@ -1,4 +1,4 @@
-<shape id="com.alightcreative.shapes.m3_clover4" name="M3 Clover4">
+<shape id="com.alightcreative.shapes.m3_clover4" name="@am:string/shape_m3_clover4">
 
     <params>
         <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />
