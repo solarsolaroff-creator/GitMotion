@@ -1,0 +1,47 @@
+<shape id="com.alightcreative.shapes.m3_pill" name="M3 Pill">
+
+    <params>
+        <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />
+    </params>
+
+    <handle id="e" param="size" type="x" />
+    <handle id="w" param="size" type="x" invert="x" />
+    <handle id="n" param="size" type="y" invert="y" />
+    <handle id="s" param="size" type="y" />
+    <handle id="se" param="size" type="xy" lock-ratio="true" />
+    <handle id="ne" param="size" type="xy" invert="y" lock-ratio="true" />
+    <handle id="sw" param="size" type="xy" invert="x" lock-ratio="true" />
+    <handle id="nw" param="size" type="xy" invert="xy" lock-ratio="true" />
+
+    <script lang="js"><![CDATA[
+
+        function getHandles(params) {
+            return {
+                n: [0, -params.size.y],
+                s: [0, params.size.y],
+                e: [params.size.x, 0],
+                w: [-params.size.x, 0],
+                ne: [params.size.x, -params.size.y],
+                se: [params.size.x, params.size.y],
+                nw: [-params.size.x, -params.size.y],
+                sw: [-params.size.x, params.size.y]
+            }
+        }
+
+        function getPath(params) {
+            let width = params.size.x;
+            let height = params.size.y;
+            return [
+                {in:[-0.43141*width,-0.690259*height],p:[-0.43141*width,-0.690259*height],out:[-0.121674*width,-1.0*height]},
+                {in:[0.380516*width,-1.0*height],p:[0.690258*width,-0.690259*height],out:[1.0*width,-0.380518*height]},
+                {in:[1.0*width,0.121672*height],p:[0.690258*width,0.431409*height],out:[0.690258*width,0.431409*height]},
+                {in:[0.431409*width,0.690258*height],p:[0.431409*width,0.690258*height],out:[0.121672*width,1.0*height]},
+                {in:[-0.380518*width,1.0*height],p:[-0.690259*width,0.690258*height],out:[-1.0*width,0.380516*height]},
+                {in:[-1.0*width,-0.121674*height],p:[-0.690259*width,-0.43141*height],out:[-0.690259*width,-0.43141*height]},
+                {closed:true}
+            ];
+        }
+
+    ]]></script>
+
+</shape>

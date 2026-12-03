@@ -1,0 +1,73 @@
+<shape id="com.alightcreative.shapes.m3_very_sunny" name="M3 Very Sunny">
+
+    <params>
+        <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />
+    </params>
+
+    <handle id="e" param="size" type="x" />
+    <handle id="w" param="size" type="x" invert="x" />
+    <handle id="n" param="size" type="y" invert="y" />
+    <handle id="s" param="size" type="y" />
+    <handle id="se" param="size" type="xy" lock-ratio="true" />
+    <handle id="ne" param="size" type="xy" invert="y" lock-ratio="true" />
+    <handle id="sw" param="size" type="xy" invert="x" lock-ratio="true" />
+    <handle id="nw" param="size" type="xy" invert="xy" lock-ratio="true" />
+
+    <script lang="js"><![CDATA[
+
+        function getHandles(params) {
+            return {
+                n: [0, -params.size.y],
+                s: [0, params.size.y],
+                e: [params.size.x, 0],
+                w: [-params.size.x, 0],
+                ne: [params.size.x, -params.size.y],
+                se: [params.size.x, params.size.y],
+                nw: [-params.size.x, -params.size.y],
+                sw: [-params.size.x, params.size.y]
+            }
+        }
+
+        function getPath(params) {
+            let width = params.size.x;
+            let height = params.size.y;
+            return [
+                {in:[-0.14158*width,-0.893048*height],p:[-0.14158*width,-0.893048*height],out:[-0.077491*width,-1.0*height]},
+                {in:[0.077489*width,-1.0*height],p:[0.141578*width,-0.893048*height],out:[0.141578*width,-0.893048*height]},
+                {in:[0.213654*width,-0.772772*height],p:[0.213654*width,-0.772772*height],out:[0.251027*width,-0.710399*height]},
+                {in:[0.324819*width,-0.679833*height],p:[0.395356*width,-0.697509*height],out:[0.395356*width,-0.697509*height]},
+                {in:[0.531369*width,-0.731593*height],p:[0.531369*width,-0.731593*height],out:[0.652309*width,-0.761901*height]},
+                {in:[0.761898*width,-0.652313*height],p:[0.731593*width,-0.531371*height],out:[0.731593*width,-0.531371*height]},
+                {in:[0.697504*width,-0.395358*height],p:[0.697504*width,-0.395358*height],out:[0.679834*width,-0.324821*height]},
+                {in:[0.710394*width,-0.25103*height],p:[0.772768*width,-0.213656*height],out:[0.772768*width,-0.213656*height]},
+                {in:[0.893045*width,-0.14158*height],p:[0.893045*width,-0.14158*height],out:[1.0*width,-0.077491*height]},
+                {in:[1.0*width,0.077489*height],p:[0.893045*width,0.141578*height],out:[0.893045*width,0.141578*height]},
+                {in:[0.772768*width,0.213654*height],p:[0.772768*width,0.213654*height],out:[0.710394*width,0.251027*height]},
+                {in:[0.679834*width,0.324819*height],p:[0.697504*width,0.395356*height],out:[0.697504*width,0.395356*height]},
+                {in:[0.731593*width,0.531369*height],p:[0.731593*width,0.531369*height],out:[0.761898*width,0.652309*height]},
+                {in:[0.652309*width,0.761898*height],p:[0.531369*width,0.731593*height],out:[0.531369*width,0.731593*height]},
+                {in:[0.395356*width,0.697504*height],p:[0.395356*width,0.697504*height],out:[0.324819*width,0.679834*height]},
+                {in:[0.251027*width,0.710394*height],p:[0.213654*width,0.772768*height],out:[0.213654*width,0.772768*height]},
+                {in:[0.141578*width,0.893045*height],p:[0.141578*width,0.893045*height],out:[0.077489*width,1.0*height]},
+                {in:[-0.077491*width,1.0*height],p:[-0.14158*width,0.893045*height],out:[-0.14158*width,0.893045*height]},
+                {in:[-0.213656*width,0.772768*height],p:[-0.213656*width,0.772768*height],out:[-0.25103*width,0.710394*height]},
+                {in:[-0.324821*width,0.679834*height],p:[-0.395358*width,0.697504*height],out:[-0.395358*width,0.697504*height]},
+                {in:[-0.531365*width,0.731593*height],p:[-0.531365*width,0.731593*height],out:[-0.652313*width,0.761898*height]},
+                {in:[-0.761901*width,0.652309*height],p:[-0.731593*width,0.531369*height],out:[-0.731593*width,0.531369*height]},
+                {in:[-0.697509*width,0.395356*height],p:[-0.697509*width,0.395356*height],out:[-0.679833*width,0.324819*height]},
+                {in:[-0.710399*width,0.251027*height],p:[-0.772772*width,0.213654*height],out:[-0.772772*width,0.213654*height]},
+                {in:[-0.893048*width,0.141578*height],p:[-0.893048*width,0.141578*height],out:[-1.0*width,0.077489*height]},
+                {in:[-1.0*width,-0.077491*height],p:[-0.893048*width,-0.14158*height],out:[-0.893048*width,-0.14158*height]},
+                {in:[-0.772772*width,-0.213656*height],p:[-0.772772*width,-0.213656*height],out:[-0.710399*width,-0.25103*height]},
+                {in:[-0.679833*width,-0.324821*height],p:[-0.697509*width,-0.395358*height],out:[-0.697509*width,-0.395358*height]},
+                {in:[-0.731593*width,-0.531365*height],p:[-0.731593*width,-0.531365*height],out:[-0.761901*width,-0.652313*height]},
+                {in:[-0.652313*width,-0.761901*height],p:[-0.531371*width,-0.731593*height],out:[-0.531371*width,-0.731593*height]},
+                {in:[-0.395358*width,-0.697509*height],p:[-0.395358*width,-0.697509*height],out:[-0.324821*width,-0.679833*height]},
+                {in:[-0.25103*width,-0.710399*height],p:[-0.213656*width,-0.772772*height],out:[-0.213656*width,-0.772772*height]},
+                {closed:true}
+            ];
+        }
+
+    ]]></script>
+
+</shape>

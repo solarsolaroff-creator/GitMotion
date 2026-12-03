@@ -1,0 +1,55 @@
+<shape id="com.alightcreative.shapes.m3_arrow" name="M3 Arrow">
+
+    <params>
+        <point id="size" label="@am:string/effect_param_size" default="100,100" type="size" />
+    </params>
+
+    <handle id="e" param="size" type="x" />
+    <handle id="w" param="size" type="x" invert="x" />
+    <handle id="n" param="size" type="y" invert="y" />
+    <handle id="s" param="size" type="y" />
+    <handle id="se" param="size" type="xy" lock-ratio="true" />
+    <handle id="ne" param="size" type="xy" invert="y" lock-ratio="true" />
+    <handle id="sw" param="size" type="xy" invert="x" lock-ratio="true" />
+    <handle id="nw" param="size" type="xy" invert="xy" lock-ratio="true" />
+
+    <script lang="js"><![CDATA[
+
+        function getHandles(params) {
+            return {
+                n: [0, -params.size.y],
+                s: [0, params.size.y],
+                e: [params.size.x, 0],
+                w: [-params.size.x, 0],
+                ne: [params.size.x, -params.size.y],
+                se: [params.size.x, params.size.y],
+                nw: [-params.size.x, -params.size.y],
+                sw: [-params.size.x, params.size.y]
+            }
+        }
+
+        function getPath(params) {
+            let width = params.size.x;
+            let height = params.size.y;
+            return [
+                {in:[0.58125*width,-0.365875*height],p:[0.45528*width,-0.585622*height],out:[0.398297*width,-0.685081*height]},
+                {in:[0.340299*width,-0.785918*height],p:[0.263255*width,-0.864894*height],out:[0.186211*width,-0.944067*height]},
+                {in:[0.086403*width,-1.0*height],p:[-0.01593*width,-0.992713*height],out:[-0.105789*width,-0.986214*height]},
+                {in:[-0.189076*width,-0.931462*height],p:[-0.254827*width,-0.85997*height],out:[-0.320578*width,-0.788479*height]},
+                {in:[-0.371658*width,-0.700443*height],p:[-0.421902*width,-0.613193*height],out:[-0.557785*width,-0.37765*height]},
+                {in:[-0.693838*width,-0.1421*height],p:[-0.829723*width,0.093648*height],out:[-0.894293*width,0.205512*height]},
+                {in:[-0.960549*width,0.322303*height],p:[-0.97842*width,0.45564*height],out:[-1.0*width,0.616739*height]},
+                {in:[-0.941836*width,0.780798*height],p:[-0.838658*width,0.887939*height],out:[-0.73076*width,1.0*height]},
+                {in:[-0.55593*width,0.990941*height],p:[-0.4246*width,0.960219*height],out:[-0.280624*width,0.926536*height]},
+                {in:[-0.139846*width,0.863124*height],p:[0.006996*width,0.863314*height],out:[0.132768*width,0.863314*height]},
+                {in:[0.25432*width,0.910194*height],p:[0.37672*width,0.944265*height],out:[0.498947*width,0.978139*height]},
+                {in:[0.630282*width,0.999013*height],p:[0.748295*width,0.948594*height],out:[0.894802*width,0.886162*height]},
+                {in:[1.0*width,0.708715*height],p:[0.997135*width,0.526538*height],out:[0.994437*width,0.360315*height]},
+                {in:[0.833265*width,0.073556*height],p:[0.833265*width,0.073556*height],out:[0.833265*width,0.073556*height]},
+                {closed:true}
+            ];
+        }
+
+    ]]></script>
+
+</shape>
