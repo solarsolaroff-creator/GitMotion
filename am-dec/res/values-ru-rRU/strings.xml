@@ -300,8 +300,8 @@
     <string name="effect_box_desc">Отображает псевдо-3D коробку, используя слой в качестве текстуры поверхности.</string>
     <string name="effect_box_name">Короб</string>
     <string name="effect_cone_name">Конус</string>
-    <string name="effect_torus_name">Тор</string>
-    <string name="effect_torus_desc">3D-форма тора с освещением и наложением текстуры.</string>
+    <string name="effect_torus3d_name">Тор 3D</string>
+    <string name="effect_torus3d_desc">3D-форма тора с освещением и наложением текстуры.</string>
     <string name="effect_simple_vignette_name">Простая виньетка</string>
     <string name="effect_simple_vignette_desc">Затемняет края слоя для эффекта виньетки.</string>
     <string name="effect_cone_desc">3D-форма конуса с освещением и наложением текстуры.</string>

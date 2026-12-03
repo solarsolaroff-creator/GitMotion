@@ -389,8 +389,8 @@ Please send this ID to Alight Creative support for further assistance."</string>
     <string name="effect_box_desc">Renders a faux-3D box using the layer as a surface texture.</string>
     <string name="effect_box_name">Box</string>
     <string name="effect_cone_name">Cone</string>
-    <string name="effect_torus_name">Torus</string>
-    <string name="effect_torus_desc">3D torus shape with lighting and texture mapping.</string>
+    <string name="effect_torus3d_name">Torus 3D</string>
+    <string name="effect_torus3d_desc">3D torus shape with lighting and texture mapping.</string>
     <string name="effect_simple_vignette_name">Simple Vignette</string>
     <string name="effect_simple_vignette_desc">Darkens the edges of the layer for a vignette look.</string>
     <string name="effect_cone_desc">3D cone shape with lighting and texture mapping.</string>
