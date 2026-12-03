@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<effect id="com.alightcreative.effects.simplevignette" name="@am:string/effect_simple_vignette_name" desc="@am:string/effect_simple_vignette_desc" category="color" tags="color,raster" thumb="thumb/simple_vignette.webp">
+    <params>
+        <texture id="inputImg" srcType="content" />
+        <spinner id="strength" default="0.5" min="0.0" max="1.0" label="@am:string/effect_param_strength" step="0.01" ticks="0.0,0.5,1.0" type="percent" />
+        <spinner id="radius" default="0.75" min="0.0" max="1.5" label="@am:string/effect_param_radius" step="0.01" ticks="0.5,1.0" type="percent" />
+        <spinner id="softness" default="0.45" min="0.0" max="1.0" label="@am:string/effect_param_softness" step="0.01" ticks="0.0,0.5,1.0" type="percent" />
+        <color id="vignetteColor" default="#FF000000" label="@am:string/effect_param_color" />
+    </params>
+    <shader type="fragment"><![CDATA[
+        void main() {
+            vec4 texColor = texture2D(inputImg.texture, acScreenNorm);
+            vec2 p = acLayerNorm - 0.5;
+            p.x *= acLayerSize.x / acLayerSize.y;
+            float d = length(p);
+            float r = radius * 0.8;
+            float s = max(softness, 0.001);
+            float v = smoothstep(r, r - s, d);
+            vec3 col = mix(vignetteColor.rgb, texColor.rgb, mix(1.0, v, strength));
+            gl_FragColor = vec4(col, texColor.a);
+        }
+    ]]></shader>
+</effect>

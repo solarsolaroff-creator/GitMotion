@@ -388,6 +388,16 @@ Please send this ID to Alight Creative support for further assistance."</string>
     <string name="effect_bloom_name">Bloom</string>
     <string name="effect_box_desc">Renders a faux-3D box using the layer as a surface texture.</string>
     <string name="effect_box_name">Box</string>
+    <string name="effect_cone_name">Cone</string>
+    <string name="effect_torus_name">Torus</string>
+    <string name="effect_torus_desc">3D torus shape with lighting and texture mapping.</string>
+    <string name="effect_simple_vignette_name">Simple Vignette</string>
+    <string name="effect_simple_vignette_desc">Darkens the edges of the layer for a vignette look.</string>
+    <string name="effect_cone_desc">3D cone shape with lighting and texture mapping.</string>
+    <string name="effect_capsule_name">Capsule</string>
+    <string name="effect_capsule_desc">3D capsule shape with lighting and texture mapping.</string>
+    <string name="effect_color_tint_name">Color Tint</string>
+    <string name="effect_color_tint_desc">Tints the layer with a selected color and intensity.</string>
     <string name="effect_boxblur3_tip">For a smoother blur, try Gaussian Blur.</string>
     <string name="effect_boxblur_desc">Blurs the layer by averaging the colors of nearby pixels in a surrounding rectangular area (hence box blur).</string>
     <string name="effect_boxblur_name">Box Blur</string>
